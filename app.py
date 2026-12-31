@@ -6,6 +6,9 @@ import cv2
 import mediapipe as mp
 import numpy as np
 import tensorflow as tf
+import keras
+print("TENSORFLOW VERSION:", tf.__version__)
+print("KERAS VERSION:", keras.__version__)
 import joblib
 from datetime import datetime
 import json
