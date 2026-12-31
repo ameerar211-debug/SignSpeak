@@ -325,20 +325,14 @@
         <div class="container mx-auto px-6">
             <div class="flex items-center justify-between">
                 <div class="flex items-center space-x-4">
-                    <div class="relative">
-                        <div class="absolute inset-0 bg-gradient-to-r from-purple-500 to-cyan-500 rounded-2xl blur-lg opacity-75"></div>
-                        <div class="relative bg-gradient-to-br from-purple-500 to-cyan-500 p-3 rounded-2xl">
-                            <i class="fas fa-hands text-3xl"></i>
-                        </div>
-                    </div>
-                    <div>
+                  <div class="flex-shrink-0">
+    <img src="{{ url_for('static', filename='sign-speak-logo.png') }}"
+         alt="Sign-Speak Logo"
+         class="w-20 h-20 object-contain rounded-xl">
+        </div>
                         <h1 class="text-3xl font-bold">SIGN'SPEAK</h1>
                         <p class="text-sm text-gray-400">AI Sign Language Interpreter</p>
                     </div>
-                </div>
-                <div class="flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r from-orange-500/20 to-rose-500/20 border border-orange-500/30">
-                    <i class="fas fa-language text-amber-400"></i>
-                    <span class="font-bold text-gray-300"><span id="signCount">{{ signs|length }}</span> Signs Available</span>
                 </div>
             </div>
         </div>
@@ -385,6 +379,84 @@
                         </button>
                     </div>
                 </div>
+<!-- Multilingual Translation -->
+<div class="card p-6 mb-8">
+    <h2 class="text-2xl font-bold text-white mb-4">
+        <i class="fas fa-globe text-orange-500 mr-2"></i>
+        Multilingual Translation
+    </h2>
+
+    <label class="text-gray-300 block mb-2">
+        Select Output Language
+    </label>
+
+    <select id="targetLanguage"
+        class="w-full p-3 rounded-xl bg-gray-800 text-white border border-gray-600 mb-4">
+        <option value="en">English</option>
+        <option value="ta">தமிழ் (Tamil)</option>
+        <option value="hi">हिन्दी (Hindi)</option>
+    </select>
+
+    <button onclick="translateLiveText()"
+        class="btn-primary text-white font-bold py-3 px-6 rounded-xl w-full">
+        <i class="fas fa-language mr-2"></i>
+        Translate
+    </button>
+
+    <div class="translation-box p-5 mt-4">
+        <p class="text-gray-400 text-sm mb-2">Translated Output</p>
+        <p id="multilingualResult" class="text-2xl font-bold text-white">
+            Translation will appear here...
+        </p>
+
+    <div class="flex gap-3 mt-4">
+    <button onclick="speakTranslatedText()"
+        class="btn-primary text-white font-bold py-3 px-6 rounded-xl">
+        <i class="fas fa-volume-up mr-2"></i>
+        Listen
+    </button>
+
+    <button onclick="speechSynthesis.cancel()"
+        class="bg-gray-700 text-white font-bold py-3 px-6 rounded-xl">
+        <i class="fas fa-stop mr-2"></i>
+        Stop
+    </button>
+</div>
+
+    </div>
+</div>
+
+           <!-- Speech to Text -->
+<div class="card p-6 mb-8">
+    <h2 class="text-2xl font-bold text-white mb-4">
+        <i class="fas fa-microphone text-orange-500 mr-2"></i>
+        Speech to Text
+    </h2>
+
+    <label class="text-gray-300 block mb-2">
+        Select Speech Language
+    </label>
+
+    <select id="speechLanguage"
+        class="w-full p-3 rounded-xl bg-gray-800 text-white border border-gray-600 mb-4">
+        <option value="en-IN">English</option>
+        <option value="ta-IN">தமிழ் (Tamil)</option>
+        <option value="hi-IN">हिन्दी (Hindi)</option>
+    </select>
+
+    <button onclick="startSpeechRecognition()"
+        class="btn-primary text-white font-bold py-3 px-6 rounded-xl w-full">
+        <i class="fas fa-microphone mr-2"></i>
+        Start Speaking
+    </button>
+
+    <div class="translation-box p-5 mt-4">
+        <p class="text-gray-400 text-sm mb-2">Recognized Speech</p>
+        <p id="speechResult" class="text-xl font-bold text-white">
+            Your speech will appear here...
+        </p>
+    </div>
+</div>
 
                 <!-- Translation Display Card -->
                 <div class="card p-6">
@@ -468,7 +540,10 @@
                             <label for="videoInput" class="btn-primary text-white font-bold py-3 px-6 rounded-xl cursor-pointer inline-block">
                                 <i class="fas fa-folder-open mr-2"></i>Browse Files
                             </label>
-                            <input type="file" id="videoInput" name="video" accept="video/*" class="hidden">
+                           <input type="file" id="videoInput" name="video"
+accept="video/mp4,video/avi,video/quicktime"
+class="hidden"
+onchange="handleFileSelect(event)">
                             <p class="text-xs text-gray-500 mt-4">Supports: MP4, AVI, MOV (Max 50MB)</p>
                         </div>
                         <div id="uploadProgress" class="mt-6 hidden">
@@ -568,7 +643,7 @@
     <!-- Footer -->
     <footer class="bg-gray-900/50 backdrop-blur-xl mt-12 py-6 border-t border-white/10 relative z-10">
         <div class="container mx-auto px-6 text-center">
-            <p class="font-bold text-gray-300 text-lg">&copy; 2024 Sign'Speak</p>
+            <p class="font-bold text-gray-300 text-lg">&copy; 2027 Sign'Speak</p>
             <p class="text-gray-500 text-sm">Built with Flask, TensorFlow & MediaPipe</p>
         </div>
     </footer>
@@ -682,6 +757,22 @@
             }, 500);
         }
 
+function formatSentence(words) {
+    if (!words || words.length === 0) {
+        return '';
+    }
+
+    let sentence = words.join(' ').trim();
+
+    sentence = sentence.charAt(0).toUpperCase() +
+               sentence.slice(1).toLowerCase();
+
+    if (!/[.!?]$/.test(sentence)) {
+        sentence += '.';
+    }
+
+    return sentence;
+}
         function updateLiveTranslation(data) {
             const currentSign = document.getElementById('currentSign');
             const confidence = document.getElementById('confidence');
@@ -701,7 +792,7 @@
                 if (translationHistory.length === 0 || translationHistory[translationHistory.length - 1] !== data.sign) {
                     translationHistory.push(data.sign);
                     if (translationHistory.length > 10) translationHistory.shift();
-                    liveTranslation.textContent = translationHistory.join(' ');
+                    liveTranslation.textContent = formatSentence(translationHistory);
 
                     if (ttsEnabled) {
                         speakText(data.sign);
@@ -1004,6 +1095,105 @@
             document.body.removeChild(a);
             URL.revokeObjectURL(url);
         }
+async function translateLiveText() {
+    const text = document.getElementById('liveTranslation').textContent.trim();
+    const target = document.getElementById('targetLanguage').value;
+    const result = document.getElementById('multilingualResult');
+
+    if (!text || text === 'Watching for signs...' ||
+        text === 'Start camera to see translations...') {
+        alert('Please recognize a sign first!');
+        return;
+    }
+
+    result.textContent = 'Translating...';
+
+    try {
+        const response = await fetch('/translate_text', {
+            method: 'POST',
+            headers: {'Content-Type': 'application/json'},
+            body: JSON.stringify({text: text, target: target})
+        });
+
+        const data = await response.json();
+
+        if (!data.success) {
+            throw new Error(data.error || 'Translation failed');
+        }
+
+        result.textContent = data.translated;
+
+    } catch (error) {
+        result.textContent = 'Translation failed: ' + error.message;
+    }
+}
+
+     function speakTranslatedText() {
+    const text = document.getElementById('multilingualResult').textContent.trim();
+    const language = document.getElementById('targetLanguage').value;
+
+    if (!text || text === 'Translation will appear here...' ||
+        text === 'Translating...') {
+        alert('Please translate some text first!');
+        return;
+    }
+
+    window.speechSynthesis.cancel();
+
+    const speech = new SpeechSynthesisUtterance(text);
+
+    const languageCodes = {
+        en: 'en-IN',
+        ta: 'ta-IN',
+        hi: 'hi-IN'
+    };
+
+    speech.lang = languageCodes[language] || 'en-IN';
+    speech.rate = 0.9;
+
+    window.speechSynthesis.speak(speech);
+}
+
+
+function startSpeechRecognition() {
+    const SpeechRecognition =
+        window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    if (!SpeechRecognition) {
+        alert("Speech recognition is not supported. Please use Google Chrome.");
+        return;
+    }
+
+    const recognition = new SpeechRecognition();
+
+    recognition.lang = document.getElementById('speechLanguage').value;
+    recognition.continuous = false;
+    recognition.interimResults = true;
+
+    const result = document.getElementById('speechResult');
+
+    result.textContent = "Listening...";
+
+    recognition.onresult = function(event) {
+        let transcript = "";
+
+        for (let i = 0; i < event.results.length; i++) {
+            transcript += event.results[i][0].transcript + " ";
+        }
+
+        result.textContent = transcript.trim();
+    };
+
+    recognition.onerror = function(event) {
+        result.textContent = "Error: " + event.error;
+    };
+
+    recognition.onend = function() {
+        console.log("Speech recognition ended.");
+    };
+
+    recognition.start();
+}
 
         // Initialize on page load
         document.addEventListener("DOMContentLoaded", () => {

@@ -36,3 +36,9 @@ static/sign_videos/
 # Generated training datasets
 sign_sequence_data.csv
 sign_sequence_data2.csv
+
+# Backup files
+*_backup.keras
+*_backup.joblib
+*_backup.json
+*_backup.csv

@@ -1,3 +1,5 @@
+import requests
+import time
 import os
 from flask import Flask, render_template, Response, request, jsonify, send_file
 import cv2
@@ -12,8 +14,9 @@ import threading
 import time
 import pyttsx3
 import re
-
+from deep_translator import GoogleTranslator
 app = Flask(__name__)
+translation_cache = {}
 
 # Configuration
 MODEL_FILE = "sign_lstm_model.keras"
@@ -242,6 +245,75 @@ def normalize_for_search(text):
     text = text.strip('_')
     return text
 
+
+@app.route('/translate_text', methods=['POST'])
+def translate_text():
+    data = request.get_json() or {}
+    text = data.get('text', '').strip()
+    target = data.get('target', 'en').lower()
+
+    languages = {
+        'en': 'en',
+        'ta': 'ta',
+        'hi': 'hi'
+    }
+
+    if not text:
+        return jsonify({'success': False, 'error': 'Please enter text'}), 400
+
+    if target not in languages:
+        return jsonify({'success': False, 'error': 'Unsupported language'}), 400
+
+    if len(text) > 500:
+        return jsonify({'success': False, 'error': 'Text must be 500 characters or fewer'}), 400
+
+    if target == 'en':
+        return jsonify({
+            'success': True,
+            'original': text,
+            'translated': text,
+            'language': 'en'
+        })
+
+    try:
+        cache_key = (text.lower(), target)
+
+        if cache_key in translation_cache:
+            translated = translation_cache[cache_key]
+        else:
+            response = requests.get(
+                "https://api.mymemory.translated.net/get",
+                params={
+                    "q": text,
+                    "langpair": f"en|{languages[target]}"
+                },
+                timeout=15
+            )
+
+            response.raise_for_status()
+            result = response.json()
+
+            if result.get("responseStatus") != 200:
+                raise Exception(
+                    result.get("responseDetails") or "Translation service unavailable"
+                )
+
+            translated = result["responseData"]["translatedText"]
+            translation_cache[cache_key] = translated
+
+        return jsonify({
+            'success': True,
+            'original': text,
+            'translated': translated,
+            'language': target
+        })
+
+    except Exception as e:
+        return jsonify({
+            'success': False,
+            'error': str(e)
+        }), 500
+
 # Routes
 @app.route('/')
 def index():
@@ -468,7 +540,14 @@ def upload_video():
         cap.release()
         os.remove(filepath)
 
-        translation = ' '.join([s['sign'] for s in detected_signs])
+               # Remove consecutive duplicate sign predictions
+        unique_signs = []
+
+        for item in detected_signs:
+            if not unique_signs or unique_signs[-1] != item['sign']:
+                unique_signs.append(item['sign'])
+
+        translation = ' '.join(unique_signs)
 
         return jsonify({
             'success': True,
@@ -491,7 +570,7 @@ if __name__ == '__main__':
         print("\n⚠️ WARNING: No signs indexed!")
         print("Please run: python index_dataset.py")
     else:
-        print(f"✅ {len(sign_index)} signs available for text-to-sign")
+        print(f"✅ {len(sign_index)} signs available or text-to-sign")
 
     print("\n🌐 Open browser to: http://localhost:5000\n")
     app.run(debug=True, host='0.0.0.0', port=5000, threaded=True)

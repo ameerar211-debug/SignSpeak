@@ -6,39 +6,34 @@
     "image_count": 4
   },
   "abuse": {
-    "original_name": "abuse",
-    "type": "video",
+    "original_name": "ABUSE",
+    "type": "image",
     "image_path": "/static/sign_images/abuse.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/abuse.mp4"
+    "image_count": 1
   },
   "afraid": {
     "original_name": "afraid",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/afraid.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/afraid.mp4"
+    "image_count": 6
   },
   "agree": {
     "original_name": "agree",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/agree.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/agree.mp4"
+    "image_count": 7
   },
   "all": {
     "original_name": "all",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/all.jpg",
-    "image_count": 4,
-    "video_path": "/static/sign_videos/all.mp4"
+    "image_count": 4
   },
   "angry": {
     "original_name": "angry",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/angry.jpg",
-    "image_count": 10,
-    "video_path": "/static/sign_videos/angry.mp4"
+    "image_count": 10
   },
   "anything": {
     "original_name": "ANYTHING",
@@ -54,38 +49,33 @@
   },
   "bad": {
     "original_name": "bad",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/bad.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/bad.mp4"
+    "image_count": 5
   },
   "beautiful": {
     "original_name": "beautiful",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/beautiful.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/beautiful.mp4"
+    "image_count": 5
   },
   "become": {
     "original_name": "become",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/become.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/become.mp4"
+    "image_count": 5
   },
   "bed": {
     "original_name": "bed",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/bed.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/bed.mp4"
+    "image_count": 7
   },
   "bored": {
     "original_name": "bored",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/bored.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/bored.mp4"
+    "image_count": 6
   },
   "bring": {
     "original_name": "BRING",
@@ -107,24 +97,21 @@
   },
   "cold": {
     "original_name": "cold",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/cold.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/cold.mp4"
+    "image_count": 7
   },
   "college_school": {
     "original_name": "college school",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/college_school.jpg",
-    "image_count": 18,
-    "video_path": "/static/sign_videos/college_school.mp4"
+    "image_count": 18
   },
   "comb": {
     "original_name": "comb",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/comb.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/comb.mp4"
+    "image_count": 7
   },
   "come": {
     "original_name": "COME",
@@ -134,45 +121,39 @@
   },
   "congratulations": {
     "original_name": "congratulations",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/congratulations.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/congratulations.mp4"
+    "image_count": 7
   },
   "crying": {
     "original_name": "crying",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/crying.jpg",
-    "image_count": 13,
-    "video_path": "/static/sign_videos/crying.mp4"
+    "image_count": 13
   },
   "dare": {
     "original_name": "dare",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/dare.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/dare.mp4"
+    "image_count": 6
   },
   "difference": {
     "original_name": "difference",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/difference.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/difference.mp4"
+    "image_count": 5
   },
   "dilemma": {
     "original_name": "dilemma",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/dilemma.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/dilemma.mp4"
+    "image_count": 6
   },
   "disappointed": {
     "original_name": "disappointed",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/disappointed.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/disappointed.mp4"
+    "image_count": 6
   },
   "do": {
     "original_name": "DO",
@@ -188,24 +169,21 @@
   },
   "enjoy": {
     "original_name": "enjoy",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/enjoy.jpg",
-    "image_count": 4,
-    "video_path": "/static/sign_videos/enjoy.mp4"
+    "image_count": 4
   },
   "favour": {
     "original_name": "favour",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/favour.jpg",
-    "image_count": 4,
-    "video_path": "/static/sign_videos/favour.mp4"
+    "image_count": 4
   },
   "fever": {
     "original_name": "fever",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/fever.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/fever.mp4"
+    "image_count": 7
   },
   "fine": {
     "original_name": "FINE",
@@ -215,24 +193,21 @@
   },
   "food": {
     "original_name": "food",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/food.jpg",
-    "image_count": 23,
-    "video_path": "/static/sign_videos/food.mp4"
+    "image_count": 23
   },
   "free": {
     "original_name": "free",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/free.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/free.mp4"
+    "image_count": 7
   },
   "friend": {
     "original_name": "friend",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/friend.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/friend.mp4"
+    "image_count": 6
   },
   "from": {
     "original_name": "FROM",
@@ -248,10 +223,9 @@
   },
   "good": {
     "original_name": "good",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/good.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/good.mp4"
+    "image_count": 7
   },
   "grateful": {
     "original_name": "GRATEFUL",
@@ -267,10 +241,9 @@
   },
   "happened": {
     "original_name": "happened",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/happened.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/happened.mp4"
+    "image_count": 5
   },
   "happy": {
     "original_name": "HAPPY",
@@ -286,23 +259,21 @@
   },
   "heart": {
     "original_name": "heart",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/heart.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/heart.mp4"
+    "image_count": 6
   },
   "hello_hi": {
-    "original_name": "HELLO HI",
+    "original_name": "HELLO / HI",
     "type": "image",
-    "image_path": "/static/sign_images/hello_hi.jpg",
+    "image_path": "/static/sign_images/hello.jpg",
     "image_count": 4
   },
   "help": {
     "original_name": "help",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/help.jpg",
-    "image_count": 26,
-    "video_path": "/static/sign_videos/help.mp4"
+    "image_count": 26
   },
   "hiding": {
     "original_name": "HIDING",
@@ -324,10 +295,9 @@
   },
   "hurt": {
     "original_name": "hurt",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/hurt.jpg",
-    "image_count": 14,
-    "video_path": "/static/sign_videos/hurt.mp4"
+    "image_count": 14
   },
   "i_me_mine_my": {
     "original_name": "I ME MINE MY",
@@ -343,10 +313,9 @@
   },
   "leave": {
     "original_name": "leave",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/leave.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/leave.mp4"
+    "image_count": 5
   },
   "like": {
     "original_name": "LIKE",
@@ -368,10 +337,9 @@
   },
   "medicine": {
     "original_name": "medicine",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/medicine.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/medicine.mp4"
+    "image_count": 6
   },
   "meet": {
     "original_name": "MEET",
@@ -417,10 +385,9 @@
   },
   "outside": {
     "original_name": "outside",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/outside.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/outside.mp4"
+    "image_count": 6
   },
   "phone": {
     "original_name": "PHONE",
@@ -442,10 +409,9 @@
   },
   "pour": {
     "original_name": "pour",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/pour.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/pour.mp4"
+    "image_count": 7
   },
   "prepare": {
     "original_name": "PREPARE",
@@ -455,10 +421,9 @@
   },
   "promise": {
     "original_name": "promise",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/promise.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/promise.mp4"
+    "image_count": 7
   },
   "really": {
     "original_name": "REALLY",
@@ -474,38 +439,33 @@
   },
   "room": {
     "original_name": "room",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/room.jpg",
-    "image_count": 8,
-    "video_path": "/static/sign_videos/room.mp4"
+    "image_count": 8
   },
   "serve": {
     "original_name": "serve",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/serve.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/serve.mp4"
+    "image_count": 7
   },
   "shirt": {
     "original_name": "shirt",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/shirt.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/shirt.mp4"
+    "image_count": 7
   },
   "sitting": {
     "original_name": "sitting",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/sitting.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/sitting.mp4"
+    "image_count": 5
   },
   "sleep": {
     "original_name": "sleep",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/sleep.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/sleep.mp4"
+    "image_count": 5
   },
   "slower": {
     "original_name": "SLOWER",
@@ -521,10 +481,9 @@
   },
   "softly": {
     "original_name": "softly",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/softly.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/softly.mp4"
+    "image_count": 5
   },
   "some_how": {
     "original_name": "SOME HOW",
@@ -540,10 +499,9 @@
   },
   "something": {
     "original_name": "something",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/something.jpg",
-    "image_count": 3,
-    "video_path": "/static/sign_videos/something.mp4"
+    "image_count": 3
   },
   "sorry": {
     "original_name": "SORRY",
@@ -565,10 +523,9 @@
   },
   "stubborn": {
     "original_name": "stubborn",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/stubborn.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/stubborn.mp4"
+    "image_count": 5
   },
   "sure": {
     "original_name": "SURE",
@@ -578,10 +535,9 @@
   },
   "take_care": {
     "original_name": "Take care",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/take_care.jpg",
-    "image_count": 8,
-    "video_path": "/static/sign_videos/take_care.mp4"
+    "image_count": 8
   },
   "take_time": {
     "original_name": "TAKE TIME",
@@ -615,10 +571,9 @@
   },
   "things": {
     "original_name": "things",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/things.jpg",
-    "image_count": 3,
-    "video_path": "/static/sign_videos/things.mp4"
+    "image_count": 3
   },
   "think": {
     "original_name": "THINK",
@@ -634,52 +589,45 @@
   },
   "tired": {
     "original_name": "tired",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/tired.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/tired.mp4"
+    "image_count": 6
   },
   "today": {
     "original_name": "today",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/today.jpg",
-    "image_count": 7,
-    "video_path": "/static/sign_videos/today.mp4"
+    "image_count": 7
   },
   "train": {
     "original_name": "train",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/train.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/train.mp4"
+    "image_count": 5
   },
   "trust": {
     "original_name": "trust",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/trust.jpg",
-    "image_count": 4,
-    "video_path": "/static/sign_videos/trust.mp4"
+    "image_count": 4
   },
   "truth": {
     "original_name": "truth",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/truth.jpg",
-    "image_count": 4,
-    "video_path": "/static/sign_videos/truth.mp4"
+    "image_count": 4
   },
   "turn_on": {
     "original_name": "turn on",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/turn_on.jpg",
-    "image_count": 6,
-    "video_path": "/static/sign_videos/turn_on.mp4"
+    "image_count": 6
   },
   "understand": {
     "original_name": "understand",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/understand.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/understand.mp4"
+    "image_count": 5
   },
   "want": {
     "original_name": "WANT",
@@ -701,10 +649,9 @@
   },
   "welcome": {
     "original_name": "welcome",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/welcome.jpg",
-    "image_count": 5,
-    "video_path": "/static/sign_videos/welcome.mp4"
+    "image_count": 5
   },
   "what": {
     "original_name": "WHAT",
@@ -726,10 +673,9 @@
   },
   "worry": {
     "original_name": "worry",
-    "type": "video",
+    "type": "image",
     "image_path": "/static/sign_images/worry.jpg",
-    "image_count": 4,
-    "video_path": "/static/sign_videos/worry.mp4"
+    "image_count": 4
   },
   "you": {
     "original_name": "YOU",
@@ -893,9 +839,10 @@
     "video_path": "/static/sign_videos/go_and_sleep.mp4"
   },
   "had_your_food": {
-    "original_name": "had your food",
-    "type": "video",
-    "video_path": "/static/sign_videos/had_your_food.mp4"
+    "original_name": "HAD YOUR FOOD (FOOD sign only)",
+    "type": "image",
+    "image_path": "/static/sign_images/food.jpg",
+    "image_count": 23
   },
   "he_came_by_train": {
     "original_name": "he came by train",
@@ -933,9 +880,10 @@
     "video_path": "/static/sign_videos/he_would_be_coming_today.mp4"
   },
   "help_me": {
-    "original_name": "help me",
-    "type": "video",
-    "video_path": "/static/sign_videos/help_me.mp4"
+    "original_name": "HELP ME (HELP sign)",
+    "type": "image",
+    "image_path": "/static/sign_images/help.jpg",
+    "image_count": 26
   },
   "hi_how_are_you": {
     "original_name": "hi how are you",
@@ -968,9 +916,10 @@
     "video_path": "/static/sign_videos/how_old_are_you.mp4"
   },
   "i_am": {
-    "original_name": "i am",
-    "type": "video",
-    "video_path": "/static/sign_videos/i_am.mp4"
+    "original_name": "I AM",
+    "type": "image",
+    "image_path": "/static/sign_images/i_me_mine_my.jpg",
+    "image_count": 97
   },
   "i_am_afraid_of_that": {
     "original_name": "i am afraid of that",
@@ -1178,14 +1127,16 @@
     "video_path": "/static/sign_videos/i_got_hurt.mp4"
   },
   "i_love_you": {
-    "original_name": "i love you",
-    "type": "video",
-    "video_path": "/static/sign_videos/i_love_you.mp4"
+    "original_name": "I LOVE YOU",
+    "type": "image",
+    "image_path": "/static/sign_images/like_love.jpg",
+    "image_count": 7
   },
   "love": {
-    "original_name": "love",
-    "type": "video",
-    "video_path": "/static/sign_videos/love.mp4"
+    "original_name": "LOVE",
+    "type": "image",
+    "image_path": "/static/sign_images/like_love.jpg",
+    "image_count": 7
   },
   "mvi_6207": {
     "original_name": "MVI 6207",
@@ -1661,5 +1612,23 @@
     "original_name": "you need a medicine, take this one",
     "type": "video",
     "video_path": "/static/sign_videos/you_need_a_medicine,_take_this_one.mp4"
+  },
+  "thank_you": {
+    "original_name": "THANK YOU",
+    "type": "image",
+    "image_path": "/static/sign_images/thank.jpg",
+    "image_count": 14
+  },
+  "how_are_you": {
+    "original_name": "HOW ARE YOU",
+    "type": "image",
+    "image_path": "/static/sign_images/how.jpg",
+    "image_count": 20
+  },
+  "hello": {
+    "original_name": "HELLO",
+    "type": "image",
+    "image_path": "/static/sign_images/hello.jpg",
+    "image_count": 1
   }
 }

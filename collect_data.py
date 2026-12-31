@@ -11,7 +11,7 @@ mp_drawing = mp.solutions.drawing_utils
 DATA_FILE = "sign_sequence_data.csv"
 FRAMES_PER_SAMPLE = 30
 FEATURES_PER_FRAME = 126
-FRAME_SKIP = 2  # Process every 2nd frame for faster collection
+FRAME_SKIP = 1  # Process every 2nd frame for faster collection
 
 def normalize_landmarks(landmarks):
     """Normalize landmarks to be wrist-relative and scale-invariant"""
